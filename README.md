@@ -252,3 +252,9 @@ MIT License - See LICENSE file for details.
 - **atlas0fd00m** and RFCat contributors for the CC1111 firmware and protocol reference
 - **Great Scott Gadgets** for the YardStick One hardware
 - **Anthropic** for Claude, which assisted in reverse-engineering the protocol and developing this implementation
+
+## Write-ups
+
+I wrote about this on my blog:
+
+- [Using Claude Code to Build gocat](https://blog.herlein.com/post/claude-code-gocat/)
